@@ -3,36 +3,92 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link href="css/style.css" rel="stylesheet">
+    <title>Dotcom | Technology Solutions</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/style.css" rel="stylesheet" />
   </head>
   <body>
-    <div class="box">Lorem, ipsum dolor sit amet</div>
-    <div class="box">Praesentium tempora nostrum</div>
-    <div class="box">possimus ad nobis iste eius</div>
+    <header>
+      <div class="contact-bar">
+        <div class="container-xxl contact-bar-inner">
+          <div class="contact-details">
+            <a href="mailto:sales@dotcom.co.in">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+              <span>sales@dotcom.co.in</span>
+            </a>
+            <a href="tel:+919324956523">
+              <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>
+              <span>+91 93249 56523</span>
+            </a>
+          </div>
+          <div class="social-links" aria-label="Social media">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
 
-    <h2>Hello Javascript</h2>
-    <h1>Heading</h1>
-    <h4 style="visibility: hidden;">Main heading</h4>
-    <h5 style="opacity: 0;">old heading</h5>
-    <div class="top">
-      <h1 id="heading">Heading</h1>
-      <h3 class="sub-head">first heading</h3>
-      <h3 class="sub-head">second heading</h3>
-      <h3 class="sub-head">third heading</h3>
-      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
-      <p>Praesentium tempora nostrum a aut voluptates repudiandae obcaecati adipisci quis dolorum</p>
-      <p>error possimus ad nobis iste eius ratione totam eos dolor nesciunt.</p>
-    </div>
-    <ul>
-      <li>first</li>
-      <li>second</li>
-      <li>third</li>
-      <li>four</li>
-      <li>five</li>
-    </ul>
-    <button>Send me!</button>
-    <script src="js/style.js"></script>
-    <!-- <script src="js/custom.js"></script> -->
+      <nav class="navbar navbar-expand-lg site-navbar" aria-label="Main navigation">
+        <div class="container-xxl">
+          <a class="navbar-brand brand" href="#" aria-label="Dotcom home">
+            <i class="fa-solid fa-microchip brand-icon" aria-hidden="true"></i>
+            <span>dotcom</span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavigation"
+            aria-controls="mainNavigation"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNavigation">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Service Offerings</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Product Catalogue</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Company
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">About us</a></li>
+                  <li><a class="dropdown-item" href="#">Our team</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contact Us</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
